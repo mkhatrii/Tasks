@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Layout</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+
+    <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f0f2f5;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Navbar */
+        nav {
+            height: 70px;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        /* Left navbar */
+        .nav_left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .fb_logo i {
+            font-size: 40px;
+            color: #1877f2;
+        }
+
+        .search_box {
+            display: flex;
+            align-items: center;
+            background-color: #f0f2f5;
+            padding: 10px 15px;
+            border-radius: 25px;
+            gap: 8px;
+        }
+
+        .search_box i {
+            color: #606770;
+            font-size: 14px;
+        }
+
+        .search_box input {
+            border: none;
+            outline: none;
+            background: transparent;
+            width: 180px;
+        }
+
+        /* Center navbar */
+        .nav_center {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .nav_center i {
+            font-size: 22px;
+            color: #65676b;
+            cursor: pointer;
+        }
+
+        .nav_center i:hover {
+            color: #1877f2;
+        }
+
+        /* Right navbar */
+        .nav_right {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .nav_right i {
+            background-color: #e4e6eb;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            cursor: pointer;
+        }
+
+        /* Main layout */
+        .container {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        /* Left sidebar */
+        .left {
+            width: 23%;
+            height: calc(100vh - 90px);
+            position: sticky;
+            top: 90px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        /* Center post section */
+        .post {
+            width: 54%;
+            min-height: 150vh;
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        /* Right sidebar */
+        .right {
+            width: 23%;
+            height: calc(100vh - 90px);
+            position: sticky;
+            top: 90px;
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 900px) {
+            .left {
+                display: none;
+            }
+
+            .post {
+                width: 70%;
+            }
+
+            .right {
+                width: 30%;
+            }
+
+            .nav_center {
+                gap: 25px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .right {
+                display: none;
+            }
+
+            .post {
+                width: 100%;
+            }
+
+            .search_box input {
+                width: 100px;
+            }
+
+            .nav_center {
+                gap: 15px;
+            }
+
+            .nav_center i {
+                font-size: 18px;
+            }
+
+            .nav_right {
+                display: none;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+
+        <!-- Left -->
+        <div class="nav_left">
+            <div class="fb_logo">
+                <i class="fa-brands fa-facebook"></i>
+            </div>
+
+            <div class="search_box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+
+        <!-- Center -->
+        <div class="nav_center">
+            <span><i class="fa-solid fa-house"></i></span>
+            <span><i class="fa-solid fa-tv"></i></span>
+            <span><i class="fa-solid fa-store"></i></span>
+            <span><i class="fa-solid fa-user-group"></i></span>
+        </div>
+
+        <!-- Right -->
+        <div class="nav_right">
+            <i class="fa-solid fa-bars"></i>
+            <i class="fa-solid fa-message"></i>
+            <i class="fa-solid fa-bell"></i>
+            <i class="fa-solid fa-user"></i>
+        </div>
+
+    </nav>
+
+    <!-- Main content -->
+    <main class="container">
+
+        <!-- Left sidebar -->
+        <aside class="left">
+            <h3>Left Sidebar</h3>
+        </aside>
+
+        <!-- Posts -->
+        <section class="post">
+            <h3>News Feed</h3>
+        </section>
+
+        <!-- Right sidebar -->
+        <aside class="right">
+            <h3>Right Sidebar</h3>
+        </aside>
+
+    </main>
+
+</body>
+</html>

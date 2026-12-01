@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <style>
+
+        nav{
+            height: 70px;
+            background-color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 12px;
+            position: sticky;
+            top: 0;
+            
+
+
+        }
+        .nav_left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .fb_logo i {
+            font-size: 40px;
+            color: #1877f2;
+        }
+
+        .search_box {
+            display: flex;
+            align-items: center;
+            background-color: #f0f2f5;
+            padding: 10px 15px;
+            border-radius: 25px;
+            gap: 8px;
+        }
+
+        .search_box input {
+            border: none;
+            outline: none;
+            background: transparent;
+            width: 180px;
+        }
+
+        .search_box i {
+            font-size: 10px;
+            color: #606770;
+        }
+        .nav-center{
+            display: flex;
+            gap: 70px;
+            color: #65676b;
+            font-size: 20px;
+            justify-content: space-around;
+        }
+
+        .nav-center span{
+            justify-content: space-around;
+
+
+           
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="nav_left">
+            <div class="fb_logo">
+                <i class="fa-brands fa-facebook"></i>
+            </div>
+
+            <div class="search_box">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="text" placeholder="Search Facebook">
+            </div>
+        </div>
+
+        <div class="nav-center">
+            <div class="nav_center">
+                <span><i class="fa-solid fa-house"></i></span>
+                <span><i class="fa-solid fa-tv"></i></span>
+                <span><i class="fa-solid fa-store"></i></span>
+                <span><i class="fa-solid fa-user-group"></i></span>
+            </div>
+
+        </div>
+        </div>
+    </nav>
+</body>
+
+</html>

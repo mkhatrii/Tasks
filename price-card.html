@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            background-color: #333;
+            font-family: "inter", sans-serif;
+            font-weight: 100;
+            color: white;
+        }
+
+        .price {
+            background-color: #101010;
+            padding: 30px;
+            width: 85%;
+            margin: 50px auto;
+            border: 1px solid skyblue;
+            box-sizing: border-box;
+        }
+
+        .price h1 {
+            font-size: 40px;
+        }
+
+        .price p {
+            color: #aaa;
+            font-size: 20px;
+            margin-top: -15px;
+            font-family: "inter", sans-serif;
+            font-weight: 100;
+
+        }
+
+        .price_cards p {
+            color: #aaa;
+            font-size: 20px;
+            margin-top: -25px;
+            font-family: "inter", sans-serif;
+            font-weight: 10px;
+            font-size: 15px;
+
+        }
+
+        .card {
+            background-color: #1c1c1c;
+            padding: 15px;
+            width: 25%;
+            border-radius: 15px;
+            border: 1px solid #333;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .price_cards {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            align-items: stretch;
+        }
+
+        .card hr {
+            width: 100%;
+            border: none;
+            border-top: 1px solid #555;
+            margin: 10px 0;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-top: -1px;
+            font-family: "inter", sans-serif;
+            font-weight: 100;
+        }
+
+        .card h2 {
+            font-size: 40px;
+            font-family: "inter", sans-serif;
+            font-weight: 100;
+            margin-top: -10px;
+        }
+
+        .card span {
+            font-size: 15px;
+        }
+
+        .card ul {
+            list-style-type: none;
+            padding: 0;
+            font-size: 11px;
+            line-height: 2.5;
+        }
+
+        .card button {
+            background-color: transparent;
+            color: white;
+            border: 1px solid gray;
+            border-radius: 20px;
+            padding: 10px 25px;
+            display: block;
+            margin: auto auto 0;
+        }
+
+        .card button:hover {
+            background-color: #5620c5;
+        }
+
+        .popular {
+            background-color: #5620c5;
+
+        }
+
+        .popular button {
+            background-color: white;
+            color: black;
+        }
+
+        .toggle {
+            display: flex;
+            border: 1px solid #333;
+            padding: 8px;
+            width: fit-content;
+            background-color: #101010;
+            margin-bottom: 30px;
+            border: 1px solid #333;
+            border-radius: 15px;
+            width: fit-content;
+            margin-left: auto;
+
+
+        }
+
+        .toggle button {
+            border: none;
+            background: transparent;
+            color: #ccc;
+            padding: 15px 25px;
+            font-size: 15px;
+            border: 1px solid #333;
+            border-radius: 20px;
+
+        }
+
+        .toggle .monthly {
+            border: 1px solid black;
+            border-radius: 12px;
+            background-color: white;
+            color: black;
+            box-shadow: inset 0 0 0 0 1px black;
+        }
+
+        .toggle .yearly {
+            border-radius: 0 8px 8px 0;
+            border: none;
+        }
+
+        .toggle button:hover {
+            background-color: #5620c5;
+            color: white;
+        }
+
+        .toggle {
+            border: 1px solid #333;
+            border-radius: 15px;
+            width: fit-content;
+            margin-left: auto;
+        }
+    </style>
+
+</head>
+
+<body>
+    <section class="price">
+        <h1>Pricing</h1>
+        <p>Whether you're an individual content creator, a brand,<br>
+            a buisness, or an agency, we've got you covered.</p>
+
+        <div class="toggle">
+            <button class="monthly">Monthly</button>
+            <button class="yearly">Yearly</button>
+        </div>
+
+        <div class="price_cards">
+            <div class="card">
+                <h3>Standard</h3>
+                <h2>$29 <span>/mo</span></h2>
+                <p>Best for content creators</p>
+                <hr>
+                <ul>
+                    <li>&#9745 5 channels</li>
+                    <li>&#9745 400 posts per month</li>
+                    <li>&#9745 Advanced Picture Editor</li>
+                    <li>&#9745 AI Autocomplete</li>
+                    <li>&#9745 AI copilot</li>
+                    <li>&#9745 Marketplace full access</li>
+                    <li>&#9745 Discovered community Support</li>
+                </ul>
+                <button>Get Started &raquo</button>
+
+            </div>
+
+            <div class="card">
+                <h3>Team</h3>
+                <h2>$39 <span>/mo</span></h2>
+                <p>Best for small brands</p>
+                <hr>
+                <ul>
+                    <li>&#9745 10 channels</li>
+                    <li>&#9745 400 posts per month</li>
+                    <li>&#9745 Advaced Picture Editor</li>
+                    <li>&#9745 AI Autocomplete</li>
+                    <li>&#9745 AI copilot</li>
+                    <li>&#9745 100 AI image per month</li>
+                    <li>&#9745 Marketplace full access</li>
+                    <li>&#9745 Discovered community Support</li>
+                </ul>
+                <button>Get Started &raquo</button>
+            </div>
+
+
+            <div class="card popular">
+                <h3>Pro</h3>
+                <h2>$49<span>/mo</span></h2>
+                <p>Best for Large buisness</p>
+                <hr>
+                <ul>
+                    <li>&#9745 30 channels</li>
+                    <li>&#9745 Unlimited posts per month</li>
+                    <li>&#9745 Managed team members</li>
+                    <li>&#9745 Advaced Picture Editor</li>
+                    <li>&#9745 AI Autocomplete</li>
+                    <li>&#9745 AI copilot</li>
+                    <li>&#9745 300 AI image per month</li>
+                    <li>&#9745 Marketplace full access</li>
+                    <li>&#9745 Discovered community Support</li>
+                </ul>
+                <button>Get Started &raquo</button>
+            </div>
+
+            <div class="card">
+                <h3>Ultimate</h3>
+                <h2>$99 <span>/mo</span></h2>
+                <p>Best for Agencies</p>
+                <hr>
+                <ul>
+                    <li>&#9745 100 channels</li>
+                    <li>&#9745 Unlimited posts per month</li>
+                    <li>&#9745 Managed team members</li>
+                    <li>&#9745 Advaced Picture Editor</li>
+                    <li>&#9745 AI Autocomplete</li>
+                    <li>&#9745 AI copilot</li>
+                    <li>&#9745 500 AI image per month</li>
+                    <li>&#9745 Marketplace full access</li>
+                    <li>&#9745 Discovered community Support</li>
+                </ul>
+                <button>Get Started &raquo</button>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

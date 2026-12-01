@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mindrisers Blogs</title>
+    <style>
+        
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background-color: white;
+    color: #444;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 7%;
+    border-bottom: 1px solid #eee;
+    gap: 20px;
+}
+
+.logo {
+    color: #008c4a;
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    font-size: 32px;
+}
+
+.logo small {
+    display: block;
+    font-size: 9px;
+    color:#333;
+    text-align: center;
+}
+
+header input {
+    width: 35%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 25px;
+}
+
+.enquiry {
+    background-color: #008c4a;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+/* Navigation Bar */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 22px;
+    border-bottom: 1px solid #eee;
+}
+
+nav a {
+    text-decoration: none;
+    color: #444;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #008c4a;
+}
+.hero {
+    background-color: #edfff5;
+    text-align: center;
+    padding: 100px 20px;
+    border-radius: 0 0 50% 50% / 0 0 12% 12%;
+}
+
+.hero h1 {
+    color: #008c4a;
+    font-size: 52px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #008c4a;
+    font-size: 21px;
+}
+.search-section {
+    display: flex;
+    justify-content: flex-end;
+    padding: 70px 7%;
+}
+
+.search-section input {
+    width: 260px;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+}
+
+.search-section button {
+    background-color: #008c4a;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 0 7% 70px;
+}
+
+.blog-card {
+    border: 1px solid #ddd;
+    border-radius: 13px;
+    overflow: hidden;
+    transition: 0.3s;
+    background-color: white;
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.blog-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 20px;
+}
+
+.blog-content h2 {
+    font-size: 20px;
+    line-height: 1.4;
+    color: #555;
+    min-height: 110px;
+}
+
+.blog-content p {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+
+    </style>
+
+
+</head>
+<body>
+    <header>
+    <div class="logo">
+        <h1>Mindrisers</h1>
+        <p>INSTITUTE OF TECHNOLOGY</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" placeholder="Search courses of your liking">
+    </div>
+    <button>Mindrisers Little Learners</button>
+    <button>Send Enquiry</button>
+  </header>
+
+    <nav>
+            <a href="#">Success Stories</a>
+            <a href="#">Blogs</a>
+            <a href="#">Placement Partners</a>
+            <a href="#">Corporate</a>
+            <a href="#">Government</a>
+            <a href="#">Online Counselling</a>
+    </nav>
+        
+        <section class="Mofu">
+            <h1>Blogs</h1>
+            <p>Our latest Updates and Hand-Picked Resources</p>
+        </section>
+        <div class="blog-search">
+            <input type="text" placeholder="Search blogs...">
+            <button>Search</button>
+        </div>
+        <section class="blog-container">
+
+        <div class="blog-card">
+            <img src="https://www.mindrisers.com.np/media/static/Images/blog/single_post/Astha.jpg"
+            alt="Web Development">
+
+            <div class="blog-content">
+                <h2>From Classroom Learning to Real-World Experience: My First Step into Digital Marketing</h2>
+                <p>2026-08-24 <span>714 Views</span></p>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.mindrisers.com.np/media/static/Images/blog/single_post/Cybersecurity_latest_updates.jpg"
+            alt="Programming">
+
+            <div class="blog-content">
+                <h2>Inside Mindrisers Cybersecurity Courses: Modules, Tools & Career Paths Explained</h2>
+                <p>2026-08-13 <span>790 Views</span></p>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.mindrisers.com.np/media/static/Images/blog/single_post/as.jpg"
+            alt="Coding">
+
+            <div class="blog-content">
+                <h2>What Are the Benefits of AI-Powered Cybersecurity Training?</h2>
+                <p>2026-08-10 <span>776 Views</span></p>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.mindrisers.com.np/media/static/Images/blog/single_post/viber_image_2026-07-31_14-34-55-881.jpg"
+            alt="Artificial Intelligence">
+
+            <div class="blog-content">
+                <h2>Artificial Intelligence is Taking over Cybersecurity</h2>
+                <p>2026-08-04 <span>813 Views</span></p>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.mindrisers.com.np/media/static/Images/blog/single_post/Cyber.jpg"
+            alt="Programming code">
+
+            <div class="blog-content">
+                <h2>Mindrisers' Updated Cybersecurity Courses: AI-Integrated Training for the Future</h2>
+                <p>2026-07-31 <span>745 Views</span></p>
+            </div>
+        </div>
+
+        <div class="blog-card">
+            <img src="https://www.mindrisers.com.np/media/static/Images/blog/single_post/Digital_marketing_1.png"
+            alt="Laptop and workspace">
+
+            <div class="blog-content">
+                <h2>How to Engage Your Target Audience as a Creator in Nepal: Real Tactics That Actually Work in 2026</h2>
+                <p>2026-06-24 <span>1054 Views</span></p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
