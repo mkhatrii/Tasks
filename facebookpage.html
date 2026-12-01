@@ -4,98 +4,690 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Facebook page</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
-        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <title>ConnectHub</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Poppins:regular,500,600,700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 
     <style>
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
 
-        nav{
-            height: 70px;
+        body {
+            background-color: #f0f2f5;
+        }
+
+        /* Navbar */
+        .navbar {
             background-color: white;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 0 12px;
+            padding: 10px 15px;
+            box-shadow: 0 0 7px #eceeef;
             position: sticky;
             top: 0;
-            
-
-
+            z-index: 100;
         }
-        .nav_left {
+
+        .leftnav {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .logo {
+            color: #1e7bf2;
+            font-size: 28px;
+        }
+
+        .searchbox {
+            background-color: #f0f2f5;
+            padding: 10px;
+            border-radius: 30px;
+        }
+
+        .searchbox input {
+            border: none;
+            outline: none;
+            background: transparent;
+        }
+
+        .midnav {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .midnav i {
+            font-size: 23px;
+            color: gray;
+            cursor: pointer;
+        }
+
+        .midnav i:hover {
+            color: #1e7bf2;
+        }
+
+        .rightnav {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .rightnav i {
+            border-radius: 50%;
+            padding: 10px;
+            background-color: #e4e6eb;
+        }
+
+        i {
+            cursor: pointer;
+        }
+
+        /* Main page */
+        .herosection {
+            display: flex;
+            gap: 15px;
+            padding: 15px;
+            align-items: flex-start;
+        }
+
+        /* Profile image */
+        .pfp {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+
+        /* Left sidebar */
+        .leftmain {
+            width: 25%;
+            padding-top: 10px;
+            position: sticky;
+            top: 80px;
+        }
+
+        .leftmain ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .leftmain ul li {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .leftmain ul li:hover {
+            background-color: #d0d1d1;
+        }
+
+        .leftmain ul li i {
+            font-size: 22px;
+            width: 28px;
+            color: #1e7bf2;
+        }
+
+        /* Middle section */
+        .middlemain {
+            width: 50%;
+            padding: 10px;
+        }
+
+        /* Stories */
+        .stories {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 0 3px #ddd;
+        }
+
+        .stories h3 {
+            margin-bottom: 12px;
+        }
+
+        .storybox {
+            display: flex;
+            gap: 10px;
+        }
+
+        .story {
+            width: 33.33%;
+            height: 140px;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .story img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Create post */
+        .createpost {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 0 3px #ddd;
+        }
+
+        .createposttop {
             display: flex;
             align-items: center;
             gap: 10px;
         }
 
-        .fb_logo i {
-            font-size: 40px;
-            color: #1877f2;
-        }
-
-        .search_box {
-            display: flex;
-            align-items: center;
-            background-color: #f0f2f5;
-            padding: 10px 15px;
-            border-radius: 25px;
-            gap: 8px;
-        }
-
-        .search_box input {
+        .createposttop input {
+            width: 100%;
+            padding: 12px;
+            border-radius: 30px;
             border: none;
             outline: none;
-            background: transparent;
-            width: 180px;
+            background-color: #f0f2f5;
         }
 
-        .search_box i {
-            font-size: 10px;
-            color: #606770;
+        .createpost hr {
+            margin: 15px 0;
         }
-        .nav-center{
+
+        .createpostbottom {
             display: flex;
-            gap: 70px;
-            color: #65676b;
-            font-size: 20px;
             justify-content: space-around;
         }
 
-        .nav-center span{
-            justify-content: space-around;
+        .createpostbottom p {
+            color: gray;
+            cursor: pointer;
+            font-size: 14px;
+        }
 
+        .createpostbottom p:hover {
+            color: #1e7bf2;
+        }
 
-           
+        /* Post container */
+        .postcontainer {
+            width: 100%;
+            background-color: white;
+            box-shadow: 0 0 3px #ddd;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+
+        .posttop {
+            display: flex;
+            gap: 10px;
+            align-items: flex-start;
+        }
+
+        .postdescr h3 {
+            font-size: 16px;
+        }
+
+        .postdescr span {
+            font-size: 12px;
+            color: gray;
+        }
+
+        .postdescr p {
+            margin: 10px 0;
+            font-size: 14px;
+        }
+
+        .postimage {
+            width: 100%;
+            display: block;
+            margin: 10px auto;
+            border-radius: 5px;
+        }
+
+        .postinter {
+            display: flex;
+            padding: 10px 0;
+            justify-content: space-evenly;
+        }
+
+        .postinter button {
+            border: none;
+            background-color: white;
+            font-size: 15px;
+            border-radius: 5px;
+            padding: 10px;
+            width: 33%;
+            cursor: pointer;
+        }
+
+        .postinter button:hover {
+            background-color: #dedede;
+        }
+
+        /* Right sidebar */
+        .rightmain {
+            width: 25%;
+            padding-top: 10px;
+            position: sticky;
+            top: 80px;
+        }
+
+        .rightbox {
+            background-color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            box-shadow: 0 0 3px #ddd;
+        }
+
+        .rightbox h3 {
+            margin-bottom: 10px;
+            font-size: 17px;
+        }
+
+        .rightbox p {
+            font-size: 13px;
+            color: #606770;
+            line-height: 1.7;
+        }
+
+        .contact {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin: 12px 0;
+        }
+
+        .contact p {
+            font-size: 14px;
+            color: black;
+        }
+
+        /* Responsive layout */
+        @media (max-width: 900px) {
+            .leftmain {
+                display: none;
+            }
+
+            .middlemain {
+                width: 70%;
+            }
+
+            .rightmain {
+                width: 30%;
+            }
+
+            .midnav {
+                gap: 25px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .rightmain {
+                display: none;
+            }
+
+            .middlemain {
+                width: 50%;
+                min-width: 0;
+                padding: 10px;
+            }
+
+            .midnav {
+                gap: 15px;
+            }
+
+            .searchbox input {
+                width: 90px;
+            }
+
+            .rightnav {
+                display: none;
+            }
+
+            .story {
+                height: 110px;
+            }
+        }
+
+        .create-story {
+            position: relative;
+            background-color: white;
+        }
+
+        .create-story .story-bg {
+            width: 100%;
+            height: 75%;
+            object-fit: cover;
+        }
+
+        .create-story .add-story {
+            position: absolute;
+            top: 65%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            background-color: #1877f2;
+            color: white;
+            border: 4px solid white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .create-story p {
+            position: absolute;
+            bottom: 10px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            color: black;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .story {
+            flex: 0 0 120px;
+            width: 120px;
+            height: 180px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            background-color: white;
+        }
+
+        .story-bg {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .story img.story-pfp {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            border: 3px solid #1877f2;
+            object-fit: cover;
+            z-index: 2;
+        }
+
+        .story p {
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            color: white;
+            font-size: 13px;
+            font-weight: 600;
+            text-shadow: 1px 1px 3px black;
         }
     </style>
 </head>
 
 <body>
-    <nav>
-        <div class="nav_left">
-            <div class="fb_logo">
-                <i class="fa-brands fa-facebook"></i>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+
+            <div class="leftnav">
+                <h1><i class="fa-brands fa-facebook"></i></h1>
+
+
+                <div class="searchbox">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" id="facebook" placeholder="Search">
+                </div>
             </div>
 
-            <div class="search_box">
-                <i class="fa-solid fa-magnifying-glass"></i>
-                <input type="text" placeholder="Search Facebook">
-            </div>
-        </div>
-
-        <div class="nav-center">
-            <div class="nav_center">
-                <span><i class="fa-solid fa-house"></i></span>
-                <span><i class="fa-solid fa-tv"></i></span>
-                <span><i class="fa-solid fa-store"></i></span>
-                <span><i class="fa-solid fa-user-group"></i></span>
+            <div class="midnav">
+                <i class="fa-solid fa-house"></i>
+                <i class="fa-solid fa-user-group"></i>
+                <i class="fa-solid fa-tv"></i>
+                <i class="fa-solid fa-store"></i>
+                <i class="fa-solid fa-gamepad"></i>
             </div>
 
-        </div>
-        </div>
-    </nav>
+            <div class="rightnav">
+                <i class="fa-solid fa-bars"></i>
+                <i class="fa-brands fa-facebook-messenger"></i>
+                <i class="fa-solid fa-bell"></i>
+                <img class="pfp"
+                    src="https://images.pexels.com/photos/29282977/pexels-photo-29282977.jpeg?cs=srgb&dl=pexels-achi-murusidze-2064615248-29282977.jpg&fm=jpg"
+                    alt="Profile">
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- Main section -->
+    <main class="herosection">
+
+        <!-- Left sidebar -->
+        <aside class="leftmain">
+            <ul>
+                <li>
+                    <img class="pfp"
+                        src="https://images.pexels.com/photos/29282977/pexels-photo-29282977.jpeg?cs=srgb&dl=pexels-achi-murusidze-2064615248-29282977.jpg&fm=jpg"
+                        alt="Profile">
+                    Maisha Khatri
+                </li>
+                <li><i class="fa-solid fa-user-group"></i> Friends</li>
+                <li><i class="fa-solid fa-clock-rotate-left"></i> Memories</li>
+                <li><i class="fa-solid fa-bookmark"></i> Saved</li>
+                <li><i class="fa-solid fa-users"></i> Groups</li>
+                <li><i class="fa-solid fa-video"></i> Videos</li>
+                <li><i class="fa-solid fa-shop"></i> Marketplace</li>
+                <li><i class="fa-solid fa-calendar"></i> Events</li>
+            </ul>
+        </aside>
+
+        <!-- Middle news feed -->
+        <section class="middlemain">
+
+            <!-- Stories -->
+            <div class="stories">
+                <h3>Stories</h3>
+
+                <div class="storybox">
+
+                    <!-- Create Story -->
+                    <div class="story create-story">
+
+                        <img class="story-bg" src="https://images.pexels.com/photos/29282977/pexels-photo-29282977.jpeg"
+                            alt="Your photo">
+
+                        <div class="add-story">
+                            <i class="fa-solid fa-plus"></i>
+                        </div>
+
+                        <p>Create Story</p>
+
+                    </div>
+
+
+                    <!-- Story 1 -->
+                    <div class="story">
+                        <img class="story-bg" src="https://images.pexels.com/photos/414171/pexels-photo-414171.jpeg"
+                            alt="Story">
+
+                        <img class="story-pfp"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6RNOlgt65D-oErhJAt_oGjq-JHmA9VYFFIw0ePyOqUw&s=10"
+                            alt="Anie">
+
+                        <p>Anie Scola</p>
+                    </div>
+
+                    <!-- Story 2 -->
+                    <div class="story">
+                        <img class="story-bg"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpKYcguI5BAVW9CAKNm9ES9U2RVXRObK4o_6lVe3JP4A&s=10"
+                            alt="Story">
+
+                        <img class="story-pfp"
+                            src="https://i.pinimg.com/564x/39/33/f6/3933f64de1724bb67264818810e3f2cb.jpg" alt="Alisha">
+
+                        <p>Alisha Shrestha</p>
+                    </div>
+
+                    <!-- Story 3 -->
+                    <div class="story">
+                        <img class="story-bg"
+                            src="https://static.vecteezy.com/system/resources/thumbnails/029/332/550/small/ai-generative-party-scene-from-a-festive-night-club-with-happy-people-and-friends-sony-a7s-realistic-image-free-photo.jpg"
+                            alt="Story">
+
+                        <img class="story-pfp"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzGnAwUTPlh45nMvf30SsNUnfM9QiEsOvIZjvelEBFwsNB3TEJOcEMMvtA&s=10"
+                            alt="Shreyas sahil">
+
+                        <p>Shreyas Sahil</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Create post -->
+            <div class="createpost">
+                <div class="createposttop">
+                    <img class="pfp" src="https://images.pexels.com/photos/29282977/pexels-photo-29282977.jpeg"
+                        alt="Profile">
+
+                    <input type="text" placeholder="What's on your mind?">
+                </div>
+
+                <hr>
+
+                <div class="createpostbottom">
+                    <p><i class="fa-solid fa-video"></i> Live video</p>
+                    <p><i class="fa-solid fa-image"></i> Photo</p>
+                    <p><i class="fa-solid fa-face-smile"></i> Feeling</p>
+                </div>
+            </div>
+
+            <!-- First post -->
+            <div class="postcontainer">
+                <div class="posttop">
+                    <img class="pfp" src="https://i.pinimg.com/originals/04/0e/8f/040e8fcc62f877fcb18023f214e53316.jpg"
+                        alt="Profile">
+
+                    <div class="postdescr">
+                        <h3>Rihan Ali</h3>
+                        <span>2 hours ago · <i class="fa-solid fa-earth-americas"></i></span>
+                        <p>Enjoying the best view ever!</p>
+                    </div>
+                </div>
+
+                <img class="postimage"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZwLT2VqIBpTtfRtIko-iUo1UKDdkkKhZZe_n9RN_ZQF-M19aHn795wts&s=10"
+                    alt="Nature">
+
+                <hr>
+
+                <div class="postinter">
+                    <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+                    <button><i class="fa-regular fa-comment"></i> Comment</button>
+                    <button><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+            </div>
+
+            <!-- Second post -->
+            <div class="postcontainer">
+                <div class="posttop">
+                    <img class="pfp"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmDagMmIyAmBzENLGRKGzm42aBzsd2ccHXfxye7M_8qDBfKv4jbdwcykoJ&s=10"
+                        alt="Profile">
+
+                    <div class="postdescr">
+                        <h3>Sneha Sharma</h3>
+                        <span>5 hours ago · <i class="fa-solid fa-earth-americas"></i></span>
+                        <p>Trying to take a break from this disturbing world
+                        </p>
+                    </div>
+                </div>
+
+                <img class="postimage"
+                    src="https://thumbs.dreamstime.com/b/woman-praying-church-back-latin-woman-woman-praying-catholic-church-living-spirituality-place-105269291.jpg"
+                    alt="Nature">
+
+                <hr>
+
+                <div class="postinter">
+                    <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+                    <button><i class="fa-regular fa-comment"></i> Comment</button>
+                    <button><i class="fa-solid fa-share"></i> Share</button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Right sidebar -->
+        <aside class="rightmain">
+
+            <div class="rightbox">
+                <h3>About Facebook</h3>
+                <p>
+                    facebook is a place to share your everyday moments,
+                    discover interesting stories and stay connected with friends.
+                    Everyone has something worth sharing!
+                </p>
+            </div>
+
+            <div class="rightbox">
+                <h3>Contacts</h3>
+
+                <div class="contact">
+                    <img class="pfp"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6RNOlgt65D-oErhJAt_oGjq-JHmA9VYFFIw0ePyOqUw&s=10"
+                        alt="Contact">
+                    <p>Anie Scola</p>
+                </div>
+
+                <div class="contact">
+                    <img class="pfp" src="https://i.pinimg.com/564x/39/33/f6/3933f64de1724bb67264818810e3f2cb.jpg"
+                        alt="Contact">
+                    <p>Alisha shrestha</p>
+                </div>
+
+                <div class="contact">
+                    <img class="pfp"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzGnAwUTPlh45nMvf30SsNUnfM9QiEsOvIZjvelEBFwsNB3TEJOcEMMvtA&s=10"
+                        alt="Contact">
+                    <p>Sreyash Sahil</p>
+                </div>
+            </div>
+
+            <div class="rightbox">
+                <h3>Trending</h3>
+                <p>#Photography</p>
+                <p>#TravelDiaries</p>
+                <p>#DailyLife</p>
+                <p>#ConnectHub</p>
+            </div>
+
+        </aside>
+
+    </main>
+
 </body>
 
 </html>
+```
